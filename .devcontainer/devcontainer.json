@@ -1,0 +1,8 @@
+{
+  "name": "KDE Plasma Desktop",
+  "build": { "dockerfile": "Dockerfile" },
+  "forwardPorts": [6080],
+  "portsAttributes": { "6080": { "label": "KDE Plasma Desktop (noVNC)", "onAutoForward": "openBrowser" } },
+  "postStartCommand": "bash start-desktop.sh",
+  "customizations": { "vscode": { "extensions": [] } }
+}
